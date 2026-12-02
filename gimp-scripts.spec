@@ -3,10 +3,10 @@
 Name:		gimp-scripts
 Summary:	Collection of script-FUs for GIMP
 Version:	40
-Release:	2
+Release:	3
 License:	GPLv2+ and GPLv3+
 Group:		Graphics
-URL:		https://www.gimphelp.org
+URL:		https://www.gimphelp.org/
 Source0:	http://www.gimphelp.org/DL/gimp_scripts-%{gimp_ver}.tar.bz2
 BuildArch:	noarch
 Requires:	gimp >= %{gimp_ver}
